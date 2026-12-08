@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Training datasets and models
+dataset/
+datasets/
+runs/
+models/
+*.pt
+*.onnx
+
+# ROS2 generated folders
+build/
+install/
+log/
+
+# Local backups and test archives
+*.zip
+*.tar.gz
+*_backup.*
+*_new.npz
+pnp_test/
+pnp_retake/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# System files
+.DS_Store
