@@ -90,3 +90,40 @@ file into the container and setting XAUTHORITY.
 Authentication credentials must not be committed.
 
 Part E: completed successfully.
+
+## Part F - Real ArUco Object Pose Estimation
+
+- Correct Group 10 object configuration synchronised.
+- Calibration files verified using SHA-256.
+- USB camera successfully opened at 640x480.
+- ArUco dictionary: DICT_5X5_100.
+- Marker dimensions: 50 mm.
+- Marker 0: tagged_box.
+- Marker 1: tagged_book.
+- Both objects detected and visualised in RViz.
+- Simultaneous detection successfully observed.
+- Live annotated camera feed displayed in RViz.
+- Initial box reprojection error: 0.0 to 1.1 px.
+
+### Depth Accuracy
+- Nominal reference distance: 0.400 m.
+- Final estimated depth: 0.399 m.
+- Absolute difference from nominal distance: 0.001 m.
+- Percentage difference: 0.25%.
+- Final 12 distinct depth readings within the 2 cm tolerance.
+
+### Q6 - Movement
+- Horizontal X increased from -0.061 to +0.145 m.
+- Downward movement increased Y from -0.005 to +0.133 m.
+- Depth remained approximately 0.50 m.
+- Directional tracking verified.
+- Exact physical displacement not independently verified.
+
+### Q7 - Occlusion
+- Covering the marker caused its TF frame to disappear
+  from RViz after the configured timeout.
+- The last cached transform retained its timestamp.
+- Uncovering the marker resumed pose estimation
+  and restored the TF frame.
+
+Part F: functional tests completed successfully.
