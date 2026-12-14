@@ -60,3 +60,33 @@ and final five-object validation remain outstanding.
 
 The offline keypoint pose accuracy issues identified
 in Lab 1 must be addressed before the final demonstration.
+
+## Part E - Dynamic TF Broadcaster
+
+- Python ROS2 broadcaster implemented successfully.
+- Package built successfully in 6.17 seconds.
+- Target publishing frequency: 20 Hz.
+- Measured publishing frequency: 19.999 Hz.
+- Standard deviation: 0.00018 seconds.
+- Two uniquely named dynamic TF frames published.
+- Both objects share the same camera parent frame.
+- Both transformations published in a single message.
+- Circular trajectory radius: 0.20 m.
+- Centre depth: 0.50 m.
+- Both dynamic frames visualised successfully in RViz.
+- RViz Global Status and TF Status: OK.
+- RViz display rate: 31 FPS.
+
+### Q5
+Both dynamic object frames disappeared after stopping
+the broadcaster. The configured frame timeout is
+2 seconds. This prevents stale object positions
+from being displayed as current detections.
+
+### Troubleshooting
+Docker initially could not access the X11 display.
+The issue was resolved by copying the host Xauthority
+file into the container and setting XAUTHORITY.
+Authentication credentials must not be committed.
+
+Part E: completed successfully.
