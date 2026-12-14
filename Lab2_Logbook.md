@@ -127,3 +127,19 @@ Part E: completed successfully.
   and restored the TF frame.
 
 Part F: functional tests completed successfully.
+
+## Part G - One-command Launch
+
+- Saved custom RViz configuration as pose_demo.rviz.
+- Package rebuilt successfully in 8.46 seconds.
+- One-command ROS2 launch successfully tested.
+- Static camera transformation published.
+- Object pose estimation node started automatically.
+- RViz started automatically with the live camera feed.
+- Fixed frame: camera_link.
+- Global Status: OK.
+- Both ArUco objects detected simultaneously.
+- RViz displayed approximately 20 FPS.
+- X11 authentication configured successfully.
+
+Part G: completed successfully.
