@@ -1,59 +1,86 @@
-# PDE3802 - Group 10
-# All distances in metres.
-
 parent_frame: camera_optical_frame
 smoothing_alpha: 0.6
-
 camera:
   device: 0
   width: 640
   height: 480
   fps: 15
   calib_file: /root/ros2_ws/src/pde3802_pose/config/calib.npz
-
 aruco:
   enabled: true
   dictionary: DICT_5X5_100
-  marker_length_m: 0.050
+  marker_length_m: 0.05
   markers:
     0: tagged_box
     1: tagged_book
-
 keypoint_model:
-  enabled: false
-  path: /root/ros2_ws/src/pde3802_pose/models/best_ncnn_model
+  enabled: true
+  path: /root/ros2_ws/src/pde3802_pose/models/v3/best_ncnn_model
   imgsz: 416
   conf: 0.5
   kpt_conf: 0.5
   max_reproj_px: 8.0
-
   objects:
+    calculator:
+      frame: calculator
+      points:
+      - - 0.01
+        - 0.018
+        - 0.0
+      - - 0.073
+        - 0.018
+        - 0.0
+      - - 0.073
+        - 0.053
+        - 0.0
+      - - 0.01
+        - 0.053
+        - 0.0
+      - - 0.013
+        - 0.161
+        - -0.002
+      - - 0.067
+        - 0.161
+        - -0.002
+    hugo_box:
+      frame: hugo_box
+      points:
+      - - 0.0
+        - 0.0
+        - 0.0
+      - - 0.117
+        - 0.0
+        - 0.0
+      - - 0.117
+        - 0.09
+        - 0.0
+      - - 0.0
+        - 0.09
+        - 0.0
+      - - 0.012
+        - 0.031
+        - 0.0
+      - - 0.093
+        - 0.044
+        - 0.0
     remote:
       frame: remote
       points:
-        - [0.024, 0.140, 0.015]
-        - [0.024, 0.115, 0.018]
-        - [0.008, 0.093, 0.019]
-        - [0.017, 0.093, 0.019]
-        - [0.027, 0.093, 0.019]
-        - [0.037, 0.093, 0.019]
-
-    stapler:
-      frame: stapler
-      points:
-        - [0.060, 0.001, 0.044]
-        - [0.090, 0.003, 0.030]
-        - [0.115, 0.001, 0.013]
-        - [0.158, 0.005, 0.030]
-        - [0.001, 0.015, 0.078]
-        - [0.096, 0.015, 0.053]
-
-    mug:
-      frame: mug
-      points:
-        - [0.000, 0.044, 0.102]
-        - [0.088, 0.044, 0.102]
-        - [0.044, 0.000, 0.102]
-        - [0.103, 0.044, 0.082]
-        - [0.090, 0.044, 0.045]
-        - [0.125, 0.044, 0.070]
+      - - 0.024
+        - 0.14
+        - 0.015
+      - - 0.024
+        - 0.115
+        - 0.018
+      - - 0.008
+        - 0.093
+        - 0.019
+      - - 0.017
+        - 0.093
+        - 0.019
+      - - 0.027
+        - 0.093
+        - 0.019
+      - - 0.037
+        - 0.093
+        - 0.019

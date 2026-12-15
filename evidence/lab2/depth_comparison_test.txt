@@ -1,0 +1,392 @@
+transforms:
+- header:
+    stamp:
+      sec: 1797321177
+      nanosec: 604056388
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.02406429523169412
+      y: -0.05436444369242025
+      z: 0.6602079377180414
+    rotation:
+      x: -0.23686219859591384
+      y: -0.10124134601625397
+      z: -0.029561801520889514
+      w: 0.9658015265177242
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797321178
+      nanosec: 703075027
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: -0.04672894001146194
+      y: 0.016560348850146612
+      z: 0.5983801801059829
+    rotation:
+      x: 0.994757364834073
+      y: -0.028168397461168983
+      z: 0.06233353748571273
+      w: 0.07601879108061332
+- header:
+    stamp:
+      sec: 1797321178
+      nanosec: 703075027
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.027977024605647962
+      y: -0.03640328599988855
+      z: 0.5964967903993548
+    rotation:
+      x: -0.16868043093809312
+      y: -0.15380941109441837
+      z: -0.021852235884208794
+      w: 0.9733509423965172
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797321180
+      nanosec: 410540424
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.010944881167009028
+      y: -0.057310621747596026
+      z: 0.5770970931339586
+    rotation:
+      x: -0.12526230178478914
+      y: -0.15136179547825535
+      z: -0.014340775864182321
+      w: 0.980404663783679
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797321181
+      nanosec: 625897355
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: -0.044286587779785655
+      y: 0.012578248072398483
+      z: 0.5715229661275346
+    rotation:
+      x: 0.9991890224330917
+      y: -0.001486507537761068
+      z: -0.010961299722901637
+      w: 0.03871611619116115
+- header:
+    stamp:
+      sec: 1797321181
+      nanosec: 625897355
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: 0.026246592364077715
+      y: -0.06989114152743024
+      z: 0.5612177997498722
+    rotation:
+      x: -0.062326392963370954
+      y: -0.12880621859165453
+      z: 0.002318508703080325
+      w: 0.9897065238290026
+- header:
+    stamp:
+      sec: 1797321181
+      nanosec: 625897355
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: -0.050959267011932645
+      y: 0.06445603333558275
+      z: 1.0432641228160866
+    rotation:
+      x: 0.8314928449570708
+      y: -0.06453877131479337
+      z: -0.10845923654006338
+      w: 0.5410092326305718
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797321182
+      nanosec: 826373194
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: 0.05232080974075884
+      y: -0.07292452994650253
+      z: 0.5399149361838129
+    rotation:
+      x: -0.0336142048748572
+      y: -0.13521102925941925
+      z: 0.014547397585653597
+      w: 0.9901396043087685
+- header:
+    stamp:
+      sec: 1797321182
+      nanosec: 826373194
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: -0.07903614618838073
+      y: 0.06374643686868116
+      z: 1.324665630501807
+    rotation:
+      x: 0.8060381182764519
+      y: -0.040005611371979735
+      z: -0.14493282067074806
+      w: 0.5724478844720552
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797321184
+      nanosec: 6095667
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: -0.030781225011964862
+      y: 0.016899520231294613
+      z: 0.5594636888873388
+    rotation:
+      x: 0.9977758311006917
+      y: 0.017066708878849663
+      z: -0.03972701699594981
+      w: 0.05073344498427377
+- header:
+    stamp:
+      sec: 1797321184
+      nanosec: 6095667
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: 0.06420273869559649
+      y: -0.06847816063036369
+      z: 0.5396362734710383
+    rotation:
+      x: -0.023719739958631927
+      y: -0.13406791312951719
+      z: 0.021714362870236977
+      w: 0.9904502284570037
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797321185
+      nanosec: 273539018
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: 0.07071681569133507
+      y: -0.051737740934621204
+      z: 0.5404878732643981
+    rotation:
+      x: -0.051137700357710134
+      y: -0.12409046622712895
+      z: 0.030591212434687303
+      w: 0.9904800197456962
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797321186
+      nanosec: 802463356
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: -0.027984955780382167
+      y: 0.039920018033288374
+      z: 0.5504399566297037
+    rotation:
+      x: 0.998835086297977
+      y: 0.012471501204743513
+      z: -0.045768394449919696
+      w: 0.008842290839458752
+- header:
+    stamp:
+      sec: 1797321186
+      nanosec: 802463356
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: 0.06762585162584114
+      y: -0.04224615763692839
+      z: 0.5359712057791743
+    rotation:
+      x: -0.053680018087520424
+      y: -0.135487232327216
+      z: 0.022344706993407407
+      w: 0.9890714734556918
+- header:
+    stamp:
+      sec: 1797321186
+      nanosec: 802463356
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: -0.09064687663567336
+      y: 0.09745957418366921
+      z: 1.3996746499427157
+    rotation:
+      x: 0.6790059953766441
+      y: -0.12156328078958352
+      z: -0.15073149604530547
+      w: 0.7081336336498851
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797321187
+      nanosec: 827079256
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: -0.03420126779719314
+      y: 0.05487521725361888
+      z: 0.5509194856348831
+    rotation:
+      x: 0.9965986977146447
+      y: -0.005842708250909878
+      z: -0.007963851447050661
+      w: 0.08181366355260247
+- header:
+    stamp:
+      sec: 1797321187
+      nanosec: 827079256
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: 0.058436916269554995
+      y: -0.03480252189625942
+      z: 0.5513575858592126
+    rotation:
+      x: -0.08673573437851939
+      y: -0.10437546324178387
+      z: 0.010272091842966498
+      w: 0.9906952907852401
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797321189
+      nanosec: 159986272
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: -0.04348824524150872
+      y: 0.051425631049006396
+      z: 0.5436719098239722
+    rotation:
+      x: 0.9970905978311204
+      y: -0.02344381232844061
+      z: -0.017897334169100193
+      w: 0.07028807018212488
+- header:
+    stamp:
+      sec: 1797321189
+      nanosec: 159986272
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: 0.04552407269181506
+      y: -0.043428727813507234
+      z: 0.5444858245162918
+    rotation:
+      x: -0.08074107996129498
+      y: -0.11437863126440719
+      z: -0.002397482032818341
+      w: 0.9901477964408479
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797321190
+      nanosec: 303814411
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: -0.049067009009621576
+      y: 0.04862512283833034
+      z: 0.543851083297859
+    rotation:
+      x: 0.9993807281879092
+      y: -0.03078157358735891
+      z: -0.008866462671216848
+      w: -0.014561617141997194
+- header:
+    stamp:
+      sec: 1797321190
+      nanosec: 303814411
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: 0.03795380926559379
+      y: -0.04958812266067955
+      z: 0.5442802695188099
+    rotation:
+      x: -0.08048190389815292
+      y: -0.1070828917093145
+      z: -0.013179148054633584
+      w: 0.9908997060775898
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797321191
+      nanosec: 745190008
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: -0.04562977433188013
+      y: 0.03743108337427556
+      z: 0.5335371272907142
+    rotation:
+      x: 0.9991539872275087
+      y: -0.033474642222585844
+      z: -0.01659157258490871
+      w: 0.017189469293753847
+- header:
+    stamp:
+      sec: 1797321191
+      nanosec: 745190008
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: 0.04006297966794849
+      y: -0.06160750819869403
+      z: 0.5345024170955456
+    rotation:
+      x: -0.07515124067599267
+      y: -0.10342770160685709
+      z: -0.01812441026876534
+      w: 0.9916282102267924
+---

@@ -1,0 +1,149 @@
+{
+    "dataset_version": 3,
+    "model": "YOLO11n-pose",
+    "image_size": 416,
+    "dataset_images": 1058,
+    "training_images": 927,
+    "validation_images": 86,
+    "testing_images": 45,
+    "classes": [
+        "calculator",
+        "hugo_box",
+        "remote"
+    ],
+    "keypoint_shape": [
+        6,
+        3
+    ],
+    "test_metrics": {
+        "box_precision": 0.9985842740028571,
+        "box_recall": 1.0,
+        "box_map50": 1.0,
+        "box_map50_95": 0.9889341875364005,
+        "pose_precision": 0.9985842740028571,
+        "pose_recall": 1.0,
+        "pose_map50": 1.0,
+        "pose_map50_95": 0.9919554455445544
+    },
+    "pose_validation": {
+        "calculator": {
+            "expected": 13,
+            "accepted": 13,
+            "rejected": 0,
+            "missing": 0,
+            "mean_reprojection_error_px": 2.464410712598735
+        },
+        "hugo_box": {
+            "expected": 19,
+            "accepted": 19,
+            "rejected": 0,
+            "missing": 0,
+            "mean_reprojection_error_px": 2.8161854315862005
+        },
+        "remote": {
+            "expected": 17,
+            "accepted": 16,
+            "rejected": 1,
+            "missing": 0,
+            "mean_reprojection_error_px": 1.9370628072277627
+        }
+    },
+    "object_points_metres": {
+        "calculator": [
+            [
+                0.01,
+                0.018,
+                0.0
+            ],
+            [
+                0.073,
+                0.018,
+                0.0
+            ],
+            [
+                0.073,
+                0.053,
+                0.0
+            ],
+            [
+                0.01,
+                0.053,
+                0.0
+            ],
+            [
+                0.013,
+                0.161,
+                -0.002
+            ],
+            [
+                0.067,
+                0.161,
+                -0.002
+            ]
+        ],
+        "hugo_box": [
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.117,
+                0.0,
+                0.0
+            ],
+            [
+                0.117,
+                0.09,
+                0.0
+            ],
+            [
+                0.0,
+                0.09,
+                0.0
+            ],
+            [
+                0.012,
+                0.031,
+                0.0
+            ],
+            [
+                0.093,
+                0.044,
+                0.0
+            ]
+        ],
+        "remote": [
+            [
+                0.024,
+                0.14,
+                0.015
+            ],
+            [
+                0.024,
+                0.115,
+                0.018
+            ],
+            [
+                0.008,
+                0.093,
+                0.019
+            ],
+            [
+                0.017,
+                0.093,
+                0.019
+            ],
+            [
+                0.027,
+                0.093,
+                0.019
+            ],
+            [
+                0.037,
+                0.093,
+                0.019
+            ]
+        ]
+    }
+}

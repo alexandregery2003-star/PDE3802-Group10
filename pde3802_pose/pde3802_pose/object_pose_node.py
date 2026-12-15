@@ -126,15 +126,26 @@ class ObjectPoseNode(Node):
 
     def detect_keypoints(self, frame):
         found = []
-        r = self.model.predict(frame, imgsz=self.kp_imgsz, conf=self.kp_conf, verbose=False)[0]
+        diagnostics = []
+
+        r = self.model.predict(
+            frame, imgsz=self.kp_imgsz,
+            conf=self.kp_conf, verbose=False
+        )[0]
+
         if r.keypoints is None or r.boxes is None or len(r.boxes) == 0:
+            self.get_logger().info(
+                'YOLO: No confident detection',
+                throttle_duration_sec=2.0
+            )
             return found
-        xy = r.keypoints.xy.cpu().numpy()                         # (n, K, 2)
+
+        xy = r.keypoints.xy.cpu().numpy()
         kc = None if r.keypoints.conf is None else r.keypoints.conf.cpu().numpy()
         cls = r.boxes.cls.cpu().numpy().astype(int)
         conf = r.boxes.conf.cpu().numpy()
 
-        best = {}                       # keep only the most confident detection per class
+        best = {}
         for i in range(len(cls)):
             name = r.names[int(cls[i])]
             if name in self.kp_objects and (name not in best or conf[i] > conf[best[name]]):
@@ -142,19 +153,42 @@ class ObjectPoseNode(Node):
 
         for name, i in best.items():
             obj = self.kp_objects[name]
-            for (u, v) in xy[i]:
+            n = len(xy[i]) if kc is None else int(
+                (kc[i] >= self.kpt_min_conf).sum()
+            )
+            detail = f'{name}: confidence={conf[i]:.2f}, keypoints={n}/{len(xy[i])}'
+
+            for u, v in xy[i]:
                 cv2.circle(frame, (int(u), int(v)), 4, (0, 255, 255), -1)
-            res = pu.solve_keypoint_pose(obj['points'], xy[i], None if kc is None else kc[i],
-                                         self.K, self.dist, min_conf=self.kpt_min_conf)
+
+            res = pu.solve_keypoint_pose(
+                obj['points'], xy[i],
+                None if kc is None else kc[i],
+                self.K, self.dist,
+                min_conf=self.kpt_min_conf
+            )
+
             if res is None:
+                diagnostics.append(detail + ' | REJECTED: PnP failed')
                 continue
+
             rvec, tvec, err, n_used = res
-            if err > self.max_reproj:   # pose does not explain the keypoints: reject it
+
+            if err > self.max_reproj:
+                diagnostics.append(detail + f' | REJECTED: reproj={err:.1f}px')
                 continue
+
+            diagnostics.append(detail + f' | ACCEPTED: reproj={err:.1f}px')
             found.append((obj['frame'], rvec, tvec, err))
+
+        if diagnostics:
+            self.get_logger().info(
+                'YOLO: ' + ' ; '.join(diagnostics),
+                throttle_duration_sec=2.0
+            )
+
         return found
 
-    # ------------------------------------------------------------------
     def tick(self):
         ok, frame = self.cap.read()
         if not ok:

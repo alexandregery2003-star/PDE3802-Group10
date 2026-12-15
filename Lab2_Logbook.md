@@ -143,3 +143,159 @@ Part F: functional tests completed successfully.
 - X11 authentication configured successfully.
 
 Part G: completed successfully.
+
+
+## Part H - Final YOLO Pose Integration (Version 3)
+
+### 15 December 2026
+
+The final YOLO11n-pose NCNN model was deployed
+successfully on the Raspberry Pi.
+
+The final five objects are:
+
+| Object | Method | TF Frame |
+|---|---|---|
+| White box | ArUco | tagged_box |
+| Book | ArUco | tagged_book |
+| Calculator | YOLO Pose | calculator |
+| HUGO box | YOLO Pose | hugo_box |
+| LG remote | YOLO Pose | remote |
+
+### Pose Estimation Pipeline
+
+- Camera acquisition at 640 x 480.
+- ArUco marker detection.
+- NCNN keypoint inference at 416 x 416.
+- SQPNP pose estimation.
+- Levenberg-Marquardt pose refinement.
+- Minimum four valid keypoints.
+- Reprojection error rejection above 8 pixels.
+- Translation and quaternion smoothing.
+- Dynamic TF publication.
+- RViz2 visualisation.
+
+### Numerical Robustness
+
+An OpenCV SQPNP numerical assertion caused an
+initial interruption during live testing.
+
+Exception handling was added to reject invalid
+PnP solutions without terminating the ROS2 node.
+
+Non-finite rotation and translation vectors and
+non-positive depth estimates are rejected.
+
+Subsequent live testing demonstrated continued
+operation with intermittent pose rejections.
+
+### Simultaneous Multi-object Validation
+
+- Parsed TF messages: 43.
+- Messages containing all five objects: 26.
+- Five-object message proportion: 60.47%.
+
+| TF Frame | Message Appearances |
+|---|---:|
+| calculator | 42 |
+| hugo_box | 42 |
+| remote | 41 |
+| tagged_book | 35 |
+| tagged_box | 26 |
+
+
+The recorded message proportion describes this
+test sequence, not a general detection accuracy.
+
+### Physical Depth Validation
+
+The nominal target depth was 0.500 m.
+Exact ground-truth depth was not independently
+verified.
+
+| Test | Samples | Mean Depth (cm) | Absolute Mean Bias (cm) |
+|---|---:|---:|---:|
+| Calculator initial | 13 | 56.06 | 6.06 |
+| Calculator retest | 14 | 80.39 | 30.39 |
+| Comparison: tagged_box | 8 | 55.65 | 5.65 |
+| Comparison: calculator | 12 | 56.05 | 6.05 |
+| Final test: tagged_box | 6 | 51.94 | 1.94 |
+| Final test: hugo_box | 8 | 53.02 | 3.02 |
+| Final test: remote | 8 | 48.54 | 1.46 |
+
+Mean paired ArUco-calculator depth difference: 6.14 mm across 8 simultaneous samples.
+
+
+### Interpretation
+
+The calculator initially showed variable depth
+estimation, particularly at less favourable
+viewing angles.
+
+The subsequent ArUco comparison demonstrated
+closer agreement between the two methods.
+
+Agreement between estimated depths does not
+establish absolute physical accuracy.
+
+The HUGO box and remote also produced live
+depth estimates close to the nominal target.
+
+### Evidence
+
+- evidence/lab2/v3_multi_object_tf.txt
+- evidence/lab2/calculator_50cm_test.txt
+- evidence/lab2/calculator_50cm_retest.txt
+- evidence/lab2/depth_comparison_test.txt
+- evidence/lab2/v3_remaining_depth_test.txt
+
+## Part I - Final Technical Status
+
+- ROS2 Jazzy environment: Operational.
+- Camera acquisition: Operational.
+- Static TF transformation: Verified.
+- Dynamic TF broadcasting: Verified.
+- Multiple dynamic frames: Verified.
+- ArUco pose estimation: Verified.
+- YOLO keypoint pose estimation: Verified.
+- NCNN model deployment: Verified.
+- Simultaneous five-object tracking: Verified.
+- One-command launch: Verified.
+- RViz2 visualisation: Operational.
+- Physical depth accuracy: Evaluated with limitations.
+- Controlled movement validation for every final object:
+  Additional evidence recommended.
+- Final lecturer sign-off: Pending.
+
+## Final Movement Validation - 15 December 2026
+
+A 90-second TF recording was performed to evaluate
+dynamic object pose updates.
+
+| Object | Samples | X Range (cm) | Y Range (cm) | Z Range (cm) | Displacement (cm) |
+|---|---:|---:|---:|---:|---:|
+| White box | 25 | 7.86 | 6.37 | 7.16 | 7.27 |
+| Book | 28 | 16.05 | 8.76 | 12.17 | 14.82 |
+| Calculator | 37 | 17.19 | 9.79 | 13.47 | 18.76 |
+| HUGO box | 34 | 12.88 | 6.71 | 15.59 | 6.52 |
+| Remote | 35 | 20.20 | 13.17 | 27.68 | 10.60 |
+
+Total unique object pose samples: 159.
+
+All five object frames demonstrated changing
+translation coordinates during the recording.
+
+Displacement represents the Euclidean distance
+between the first and last estimated positions.
+
+Physical displacement was not independently measured.
+Pose estimation noise may contribute to the changes.
+
+### Final Visual Evidence
+
+- evidence/lab2/v3_movement_test.txt
+- evidence/lab2/v3_all_five_objects_rviz.png
+
+Dynamic pose updates: Verified for all five objects.
+
+Lecturer sign-off: Pending.

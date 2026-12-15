@@ -138,11 +138,17 @@ def solve_keypoint_pose(model_pts, image_pts, kpt_conf, K, dist,
 
     obj, img = model_pts[keep], image_pts[keep]
     # SQPNP works for planar and non-planar point sets with >= 3 points.
-    ok, rvec, tvec = cv2.solvePnP(obj, img, K, dist, flags=cv2.SOLVEPNP_SQPNP)
-    if not ok:
+    try:
+        ok, rvec, tvec = cv2.solvePnP(obj, img, K, dist, flags=cv2.SOLVEPNP_SQPNP)
+        if not ok:
+            return None
+        # Polish the result with Levenberg-Marquardt refinement.
+        rvec, tvec = cv2.solvePnPRefineLM(obj, img, K, dist, rvec, tvec)
+    except cv2.error:
         return None
-    # Polish the result with Levenberg-Marquardt refinement.
-    rvec, tvec = cv2.solvePnPRefineLM(obj, img, K, dist, rvec, tvec)
+
+    if not np.isfinite(rvec).all() or not np.isfinite(tvec).all():
+        return None
     if tvec[2, 0] <= 0:      # object behind the camera: impossible, reject
         return None
     return rvec, tvec, reprojection_error(obj, img, rvec, tvec, K, dist), int(keep.sum())

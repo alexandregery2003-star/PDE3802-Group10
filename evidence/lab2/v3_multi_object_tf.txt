@@ -1,0 +1,3062 @@
+transforms:
+- header:
+    stamp:
+      sec: 1797318928
+      nanosec: 792182146
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.06701058764553008
+      y: -0.00703050932360421
+      z: 0.7506844622907942
+    rotation:
+      x: 0.9883171670467289
+      y: -0.006915723309551243
+      z: 0.0021254242114653542
+      w: 0.15223939261490452
+- header:
+    stamp:
+      sec: 1797318928
+      nanosec: 792182146
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.039217689805539475
+      y: 0.15370345443418168
+      z: 0.7427853826020661
+    rotation:
+      x: 0.9823519083818529
+      y: -0.040102218505014164
+      z: -0.024949793849606675
+      w: 0.1809807944406531
+- header:
+    stamp:
+      sec: 1797318928
+      nanosec: 792182146
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.13706977231474848
+      y: -0.018814419460579483
+      z: 0.7651994307361023
+    rotation:
+      x: -0.15700248700027128
+      y: -0.01079871512698293
+      z: -0.06586364481559824
+      w: 0.9853403407548789
+- header:
+    stamp:
+      sec: 1797318928
+      nanosec: 792182146
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.15648927645369384
+      y: 0.11236925596322865
+      z: 0.8400299324558731
+    rotation:
+      x: -0.05892644905362913
+      y: 0.0474982653015846
+      z: -0.041130174613770845
+      w: 0.9962830406724341
+- header:
+    stamp:
+      sec: 1797318928
+      nanosec: 792182146
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.09951201174966876
+      y: 0.15463655096661044
+      z: 0.5765072017510862
+    rotation:
+      x: 0.9006592573291973
+      y: 0.013301025991511147
+      z: -0.10313348752552354
+      w: 0.42189983247877066
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318929
+      nanosec: 559379102
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.04181813306587971
+      y: 0.15299395504837118
+      z: 0.7389618936508929
+    rotation:
+      x: 0.9816858447879487
+      y: -0.030925814453687472
+      z: 0.03552862459519427
+      w: 0.1845920176435626
+- header:
+    stamp:
+      sec: 1797318929
+      nanosec: 559379102
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.15546547298812
+      y: 0.11277119145922912
+      z: 0.8409344728351185
+    rotation:
+      x: -0.03745573555362644
+      y: 0.032549565129429664
+      z: -0.041819725010322446
+      w: 0.9978921305853067
+- header:
+    stamp:
+      sec: 1797318929
+      nanosec: 559379102
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.09373139707085877
+      y: 0.1433921750304668
+      z: 0.5358434156702596
+    rotation:
+      x: 0.8898742656289758
+      y: 0.021192846878860496
+      z: -0.08195930206039134
+      w: 0.4482826423343133
+- header:
+    stamp:
+      sec: 1797318929
+      nanosec: 559379102
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.1350193308755274
+      y: -0.01944186105605782
+      z: 0.7546426556408854
+    rotation:
+      x: -0.15302290628815138
+      y: -0.008512391179550991
+      z: -0.06873267267782378
+      w: 0.985792751573117
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318930
+      nanosec: 361310634
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.03996250600685952
+      y: 0.1568580116632575
+      z: 0.7318166586539443
+    rotation:
+      x: 0.9955273343276817
+      y: -0.036257257238176015
+      z: 0.009992434596733846
+      w: 0.08666538614011288
+- header:
+    stamp:
+      sec: 1797318930
+      nanosec: 361310634
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.06641945472738457
+      y: -0.0034823406708615655
+      z: 0.7540691304268772
+    rotation:
+      x: 0.9915611433799413
+      y: -0.016507681983087993
+      z: -0.0024124523689761294
+      w: 0.12856195179047422
+- header:
+    stamp:
+      sec: 1797318930
+      nanosec: 361310634
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.09606219289367818
+      y: 0.15080194443660694
+      z: 0.5469626158070973
+    rotation:
+      x: 0.8914614859713539
+      y: 0.014245501602830562
+      z: -0.09024853528415512
+      w: 0.4437890113476155
+- header:
+    stamp:
+      sec: 1797318930
+      nanosec: 361310634
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.13781309630785393
+      y: -0.013111973334645668
+      z: 0.7464797857742642
+    rotation:
+      x: -0.18341682600714249
+      y: -0.013810566797694672
+      z: -0.07774509151700916
+      w: 0.9798587841761709
+- header:
+    stamp:
+      sec: 1797318930
+      nanosec: 361310634
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.1501716326938143
+      y: 0.10344748833230763
+      z: 0.7829493717559195
+    rotation:
+      x: -0.06660207024845825
+      y: -0.12862623977984533
+      z: -0.03121205375956675
+      w: 0.988961709258163
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318931
+      nanosec: 41008046
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.09455351325227872
+      y: 0.1483679886748485
+      z: 0.5380096028897314
+    rotation:
+      x: 0.8867001657097957
+      y: 0.016442229207757408
+      z: -0.09736790496890611
+      w: 0.4516768317180621
+- header:
+    stamp:
+      sec: 1797318931
+      nanosec: 41008046
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.138640496049081
+      y: -0.0132974159042767
+      z: 0.7476927120935952
+    rotation:
+      x: -0.16192523341905277
+      y: -0.021203405664257283
+      z: -0.07686534413276998
+      w: 0.9835763077879484
+- header:
+    stamp:
+      sec: 1797318931
+      nanosec: 41008046
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.14810724392490787
+      y: 0.09784391024326564
+      z: 0.7570750878616137
+    rotation:
+      x: -0.09963975358857134
+      y: -0.16306476314084967
+      z: -0.034438721717108156
+      w: 0.9809667563037592
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318931
+      nanosec: 699502516
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.06778051800501984
+      y: -0.0026358307655426835
+      z: 0.7383383688926899
+    rotation:
+      x: 0.9906347987966501
+      y: -0.016491589564108556
+      z: -0.011540832553947456
+      w: 0.1350464071004167
+- header:
+    stamp:
+      sec: 1797318931
+      nanosec: 699502516
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.0423833734549111
+      y: 0.1585832107593409
+      z: 0.7273992442430899
+    rotation:
+      x: 0.9976532974459545
+      y: -0.04786977893803694
+      z: -0.0028986926602340164
+      w: 0.048866961645868054
+- header:
+    stamp:
+      sec: 1797318931
+      nanosec: 699502516
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.13693279524731322
+      y: -0.012875720082992962
+      z: 0.7410869041328059
+    rotation:
+      x: -0.016151415468220378
+      y: -0.04367294662605446
+      z: -0.06900893181400336
+      w: 0.9965287616728686
+- header:
+    stamp:
+      sec: 1797318931
+      nanosec: 699502516
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.10324687185913
+      y: 0.1505268618556079
+      z: 0.541749947597714
+    rotation:
+      x: 0.8899274169958695
+      y: -0.007916921623360986
+      z: -0.07780434024977398
+      w: 0.44934730384121224
+- header:
+    stamp:
+      sec: 1797318931
+      nanosec: 699502516
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.15148074937930472
+      y: 0.11304406387811201
+      z: 0.8043615249150797
+    rotation:
+      x: -0.03134794555588109
+      y: -0.10241435701804692
+      z: -0.028526834931082413
+      w: 0.9938384302666206
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318932
+      nanosec: 215428466
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.042627101988173995
+      y: 0.15934014716046196
+      z: 0.7256680751046318
+    rotation:
+      x: 0.9890623213179698
+      y: -0.051210376862131465
+      z: -0.022534200740801945
+      w: 0.136475022065288
+- header:
+    stamp:
+      sec: 1797318932
+      nanosec: 215428466
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.06829474406670176
+      y: -0.002211893609762526
+      z: 0.7354743318033989
+    rotation:
+      x: 0.9879585731742564
+      y: -0.018289874842265554
+      z: -0.01717314091868427
+      w: 0.1526709579478973
+- header:
+    stamp:
+      sec: 1797318932
+      nanosec: 215428466
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.1367510720472297
+      y: -0.01215061428568099
+      z: 0.7386974506538713
+    rotation:
+      x: 0.04437720966708186
+      y: -0.05235065570705673
+      z: -0.06579988146638836
+      w: 0.9954699632375726
+- header:
+    stamp:
+      sec: 1797318932
+      nanosec: 215428466
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.10778266066614996
+      y: 0.15786318916834569
+      z: 0.5551796414362675
+    rotation:
+      x: 0.9077088012851325
+      y: -0.014284236349308607
+      z: -0.08671562557587005
+      w: 0.4102939104378839
+- header:
+    stamp:
+      sec: 1797318932
+      nanosec: 215428466
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.15267309075143135
+      y: 0.11934277757536256
+      z: 0.8224488456242458
+    rotation:
+      x: -0.0016979102963812138
+      y: -0.0738651434114975
+      z: -0.02632307800998919
+      w: 0.9969193313671394
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318932
+      nanosec: 782568633
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.04422185768303858
+      y: 0.15774170429909976
+      z: 0.7283603236273175
+    rotation:
+      x: 0.9938095265211401
+      y: -0.04959647212573856
+      z: -0.005961671767521808
+      w: 0.09923342893523625
+- header:
+    stamp:
+      sec: 1797318932
+      nanosec: 782568633
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.06936254594995354
+      y: -0.004569710254486544
+      z: 0.7371858583166546
+    rotation:
+      x: 0.9880873548325894
+      y: -0.015862091902652555
+      z: -0.011957438645820625
+      w: 0.15260666080299343
+- header:
+    stamp:
+      sec: 1797318932
+      nanosec: 782568633
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.15292822687077176
+      y: 0.1195599254553113
+      z: 0.8294273533498684
+    rotation:
+      x: 0.0012324110247735232
+      y: -0.03463534009346724
+      z: -0.02924313915414571
+      w: 0.9989713275125003
+- header:
+    stamp:
+      sec: 1797318932
+      nanosec: 782568633
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.13658919005687167
+      y: -0.013188669229928354
+      z: 0.7441665867068332
+    rotation:
+      x: -0.07323536158143228
+      y: -0.0347570243608971
+      z: -0.07424980441634345
+      w: 0.9939393832703017
+- header:
+    stamp:
+      sec: 1797318932
+      nanosec: 782568633
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.10820197335136444
+      y: 0.15314359040618708
+      z: 0.5509092966458248
+    rotation:
+      x: 0.9033908148913521
+      y: -0.014207751319855931
+      z: -0.07703862877746184
+      w: 0.4216019746733409
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318933
+      nanosec: 372552368
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.04542273139059494
+      y: 0.1574427673932191
+      z: 0.7262000825188466
+    rotation:
+      x: 0.9909182779018202
+      y: -0.049036769965185
+      z: -0.03520085330065442
+      w: 0.12015515652013566
+- header:
+    stamp:
+      sec: 1797318933
+      nanosec: 372552368
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.07010577441438802
+      y: -0.0051318435184394325
+      z: 0.7316658859503296
+    rotation:
+      x: 0.9871690101357784
+      y: -0.015522465533038947
+      z: -0.019335708361442685
+      w: 0.1577419692836502
+- header:
+    stamp:
+      sec: 1797318933
+      nanosec: 372552368
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.15256268451190041
+      y: 0.12051175809960352
+      z: 0.8342722874333555
+    rotation:
+      x: 0.00648473109788336
+      y: -0.012823186872646141
+      z: -0.029799357543084184
+      w: 0.9994526063956393
+- header:
+    stamp:
+      sec: 1797318933
+      nanosec: 372552368
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.13566646410584815
+      y: -0.013316775730881445
+      z: 0.7462727319218885
+    rotation:
+      x: -0.1267445710293551
+      y: -0.02751953833225757
+      z: -0.07471771413920639
+      w: 0.9887344193049902
+- header:
+    stamp:
+      sec: 1797318933
+      nanosec: 372552368
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.11090598400455143
+      y: 0.1522791251597268
+      z: 0.5469547063634014
+    rotation:
+      x: 0.9014308003816024
+      y: -0.026984559126835346
+      z: -0.07477718132405504
+      w: 0.4255616510511063
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318933
+      nanosec: 937764621
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.043885360218975
+      y: 0.161128876493067
+      z: 0.7254181938509672
+    rotation:
+      x: 0.9947586932447442
+      y: -0.04857313107189563
+      z: -0.03920643045463182
+      w: 0.0809854861249078
+- header:
+    stamp:
+      sec: 1797318933
+      nanosec: 937764621
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.13646320421872282
+      y: -0.009153034601586616
+      z: 0.7357065854042136
+    rotation:
+      x: -0.17939649199151103
+      y: -0.02389308334183582
+      z: -0.08415026559760151
+      w: 0.9798799681743744
+- header:
+    stamp:
+      sec: 1797318933
+      nanosec: 937764621
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.15311099836410832
+      y: 0.12458125955309546
+      z: 0.8411825988961822
+    rotation:
+      x: 0.02130376501453052
+      y: -0.04683909819417533
+      z: -0.019424691591571275
+      w: 0.9984863193019393
+- header:
+    stamp:
+      sec: 1797318933
+      nanosec: 937764621
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.10922816303143001
+      y: 0.1568736337487583
+      z: 0.5562996104793866
+    rotation:
+      x: 0.9060081276981005
+      y: -0.01769678990501059
+      z: -0.09613589963273386
+      w: 0.41181790268739565
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318934
+      nanosec: 467590828
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.0700361072164111
+      y: 0.00012385363859884237
+      z: 0.7313486778632776
+    rotation:
+      x: 0.9894095573731226
+      y: -0.017387290951153163
+      z: -0.00789626429383155
+      w: 0.14388905066857494
+- header:
+    stamp:
+      sec: 1797318934
+      nanosec: 467590828
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.043946274185076406
+      y: 0.16223058638795124
+      z: 0.7185821447224593
+    rotation:
+      x: 0.9905769479032891
+      y: -0.039615010764915685
+      z: 0.041736164803170106
+      w: 0.12428215379620143
+- header:
+    stamp:
+      sec: 1797318934
+      nanosec: 467590828
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.11253539542543538
+      y: 0.16317929487873029
+      z: 0.565655537949036
+    rotation:
+      x: 0.9152298584886116
+      y: -0.022537095118525804
+      z: -0.09162828013641919
+      w: 0.39172776740202686
+- header:
+    stamp:
+      sec: 1797318934
+      nanosec: 467590828
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.1365895322855174
+      y: -0.006212164570924368
+      z: 0.7454042764866087
+    rotation:
+      x: -0.16854652231750739
+      y: -0.010827818642427262
+      z: -0.08016958997892779
+      w: 0.9823683957664412
+- header:
+    stamp:
+      sec: 1797318934
+      nanosec: 467590828
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.14789753413686021
+      y: 0.1124165681170377
+      z: 0.7863176759501284
+    rotation:
+      x: 0.005513957553317955
+      y: -0.010748729258506846
+      z: -0.030568101635110444
+      w: 0.9994596801541586
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318935
+      nanosec: 69739105
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.06786712236848659
+      y: 0.002887188729171719
+      z: 0.7293806405771899
+    rotation:
+      x: 0.9894065601303919
+      y: -0.016900195802873913
+      z: -0.012046505771441895
+      w: 0.14367993545192173
+- header:
+    stamp:
+      sec: 1797318935
+      nanosec: 69739105
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.04325841506371892
+      y: 0.16494297553839718
+      z: 0.7212480933236596
+    rotation:
+      x: 0.9850721911394466
+      y: -0.04781015093291154
+      z: -0.002860629547405279
+      w: 0.1653444420296444
+- header:
+    stamp:
+      sec: 1797318935
+      nanosec: 69739105
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.13776908844417585
+      y: -0.003812649908995206
+      z: 0.747009853617218
+    rotation:
+      x: -0.16371508279604022
+      y: -0.012699130179133917
+      z: -0.07952230080787817
+      w: 0.9832152904791506
+- header:
+    stamp:
+      sec: 1797318935
+      nanosec: 69739105
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.10786464037038457
+      y: 0.1622916595645036
+      z: 0.5537328346859515
+    rotation:
+      x: 0.9081508042060847
+      y: -0.022999638004488707
+      z: -0.10758979832548377
+      w: 0.40392767764512705
+- header:
+    stamp:
+      sec: 1797318935
+      nanosec: 69739105
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.14888512993962208
+      y: 0.1099454555922997
+      z: 0.7771206560681934
+    rotation:
+      x: -0.02449080015529088
+      y: 0.01718246996413243
+      z: -0.04101104442987631
+      w: 0.998710697683997
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318935
+      nanosec: 541274201
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.06823560868666664
+      y: 0.0015094161019454755
+      z: 0.7306325081100671
+    rotation:
+      x: 0.9904212114997282
+      y: -0.018089075470698143
+      z: -0.0046913264224823625
+      w: 0.13680862771193866
+- header:
+    stamp:
+      sec: 1797318935
+      nanosec: 541274201
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.04357738276112447
+      y: 0.16308938534223066
+      z: 0.7217954274633722
+    rotation:
+      x: 0.9884711700054716
+      y: -0.04789320108794052
+      z: 0.027092210866930012
+      w: 0.14105672429170518
+- header:
+    stamp:
+      sec: 1797318935
+      nanosec: 541274201
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.15100784105016887
+      y: 0.12018412465201464
+      z: 0.8155873095014479
+    rotation:
+      x: 0.012242404340447701
+      y: -0.033018380963012205
+      z: -0.023355096004919914
+      w: 0.9991068258925806
+- header:
+    stamp:
+      sec: 1797318935
+      nanosec: 541274201
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.1374025461401405
+      y: -0.003957521026557463
+      z: 0.7395370636808152
+    rotation:
+      x: -0.19183213926397388
+      y: -0.012158339280900729
+      z: -0.08610445392373252
+      w: 0.9775677102614599
+- header:
+    stamp:
+      sec: 1797318935
+      nanosec: 541274201
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.10865052059854653
+      y: 0.16160097561304326
+      z: 0.5519378157144845
+    rotation:
+      x: 0.9106463918270484
+      y: -0.02340394701915573
+      z: -0.09946604425374561
+      w: 0.40035223286103233
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318936
+      nanosec: 130013438
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.06982030114730735
+      y: 0.0001419446317665395
+      z: 0.7282171783927218
+    rotation:
+      x: 0.9888259004270478
+      y: -0.015369093362861975
+      z: -0.00708742973019498
+      w: 0.14811110003528266
+- header:
+    stamp:
+      sec: 1797318936
+      nanosec: 130013438
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.04495281860411517
+      y: 0.16205652004126958
+      z: 0.7230867118745288
+    rotation:
+      x: 0.9835440734717603
+      y: -0.05087917305514943
+      z: -0.010200950096460075
+      w: 0.1730557884178689
+- header:
+    stamp:
+      sec: 1797318936
+      nanosec: 130013438
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.15030862471157655
+      y: 0.12328198860433154
+      z: 0.8303869386486177
+    rotation:
+      x: 0.02394532454035384
+      y: -0.027972029857599678
+      z: -0.015862955638501108
+      w: 0.9991959535630204
+- header:
+    stamp:
+      sec: 1797318936
+      nanosec: 130013438
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.10743578587306762
+      y: 0.15547610385709856
+      z: 0.536222967512906
+    rotation:
+      x: 0.8973513288957152
+      y: -0.025407725097833615
+      z: -0.0871745406987934
+      w: 0.43187456453049106
+- header:
+    stamp:
+      sec: 1797318936
+      nanosec: 130013438
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.135925220924442
+      y: -0.007171581506253245
+      z: 0.7454043847182423
+    rotation:
+      x: -0.16911133508414214
+      y: -0.014797930862326192
+      z: -0.07562357514165247
+      w: 0.982579998000696
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318936
+      nanosec: 814729004
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.06810956281922029
+      y: -0.0005001410823830111
+      z: 0.7303305657213064
+    rotation:
+      x: 0.9903049010629146
+      y: -0.017597057471389815
+      z: -0.002236380540682468
+      w: 0.1377735283035057
+- header:
+    stamp:
+      sec: 1797318936
+      nanosec: 814729004
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.04324403927631962
+      y: 0.16124307486600542
+      z: 0.7213070067909582
+    rotation:
+      x: 0.9915037839284624
+      y: -0.05518867140208583
+      z: -0.05252700308798329
+      w: 0.10542945959744188
+- header:
+    stamp:
+      sec: 1797318936
+      nanosec: 814729004
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.13706404158424573
+      y: -0.007499260339447373
+      z: 0.7330377186566146
+    rotation:
+      x: -0.19436172857999953
+      y: -0.018088016101071712
+      z: -0.08336157104655778
+      w: 0.9772139942763671
+- header:
+    stamp:
+      sec: 1797318936
+      nanosec: 814729004
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.1085837220870584
+      y: 0.16124152174977052
+      z: 0.5577627307243229
+    rotation:
+      x: 0.9128650142839255
+      y: -0.016278168733304142
+      z: -0.09771850316759775
+      w: 0.3960600725367082
+- header:
+    stamp:
+      sec: 1797318936
+      nanosec: 814729004
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.14762223931890656
+      y: 0.1105423713507449
+      z: 0.7857313956797151
+    rotation:
+      x: -0.03892333371727539
+      y: -0.1416237037804866
+      z: -0.020436953453249137
+      w: 0.9889438970706984
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318937
+      nanosec: 440946739
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.034913570319529075
+      y: 0.15658606098714128
+      z: 0.7187986940315387
+    rotation:
+      x: 0.984016920010892
+      y: -0.04725585331284941
+      z: -0.029649989858217547
+      w: 0.16911080261579922
+- header:
+    stamp:
+      sec: 1797318937
+      nanosec: 440946739
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.060247685993324925
+      y: -0.003959365706462324
+      z: 0.7290360390392507
+    rotation:
+      x: 0.9880970203931799
+      y: -0.014925281366518517
+      z: 0.004721203148174487
+      w: 0.1530334097740871
+- header:
+    stamp:
+      sec: 1797318937
+      nanosec: 440946739
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.16082481121904224
+      y: 0.11335060732273872
+      z: 0.8064860341019731
+    rotation:
+      x: -0.013727565588333372
+      y: -0.03832688676893834
+      z: -0.028344543440856792
+      w: 0.9987688373946938
+- header:
+    stamp:
+      sec: 1797318937
+      nanosec: 440946739
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.14619652502527147
+      y: -0.012274608184389869
+      z: 0.7441134823517717
+    rotation:
+      x: -0.16979675319541257
+      y: -0.022563239185822
+      z: -0.07799938222340382
+      w: 0.9821283313368507
+- header:
+    stamp:
+      sec: 1797318937
+      nanosec: 440946739
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.10001472574295245
+      y: 0.15342615880573426
+      z: 0.5418553301071747
+    rotation:
+      x: 0.9006498679618548
+      y: -0.02814969728471749
+      z: -0.09590266927304363
+      w: 0.42289488990691004
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318938
+      nanosec: 7325737
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.0305627188125881
+      y: 0.1591422437884838
+      z: 0.7278805919681426
+    rotation:
+      x: 0.994662172138845
+      y: -0.0521903151581561
+      z: -0.053987274727229334
+      w: 0.07077222963319563
+- header:
+    stamp:
+      sec: 1797318938
+      nanosec: 7325737
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.1682946978872829
+      y: 0.11619630752724652
+      z: 0.8155408456063709
+    rotation:
+      x: 0.020253596359980173
+      y: -0.012250853884936299
+      z: -0.03261922895632094
+      w: 0.9991875170936996
+- header:
+    stamp:
+      sec: 1797318938
+      nanosec: 7325737
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.1499427887108551
+      y: -0.012392454475081282
+      z: 0.7477190373348124
+    rotation:
+      x: -0.164712778129085
+      y: -0.0329451398277814
+      z: -0.07703598646484557
+      w: 0.9827765642668301
+- header:
+    stamp:
+      sec: 1797318938
+      nanosec: 7325737
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.09820488147852333
+      y: 0.151078497127753
+      z: 0.5441768642333474
+    rotation:
+      x: 0.8932814085400625
+      y: -0.018753664115931237
+      z: -0.060368060878352475
+      w: 0.445030698339672
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318938
+      nanosec: 638459697
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.030980401317090258
+      y: 0.1568082351196225
+      z: 0.7255117153105245
+    rotation:
+      x: 0.9917537362078254
+      y: -0.04750861508318865
+      z: -0.002877073393353248
+      w: 0.11899235546616348
+- header:
+    stamp:
+      sec: 1797318938
+      nanosec: 638459697
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.05836442430327786
+      y: -0.005611250921161192
+      z: 0.7362145915894083
+    rotation:
+      x: 0.9896743800845722
+      y: -0.01686022183731532
+      z: -0.0034986348186709522
+      w: 0.14229586739684305
+- header:
+    stamp:
+      sec: 1797318938
+      nanosec: 638459697
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.1507720543634185
+      y: -0.01438834531424752
+      z: 0.7494851064192727
+    rotation:
+      x: -0.16065148084726666
+      y: -0.026437793098696365
+      z: -0.07443256926785628
+      w: 0.9838454845298811
+- header:
+    stamp:
+      sec: 1797318938
+      nanosec: 638459697
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.1673406795719016
+      y: 0.1147421582563958
+      z: 0.8127405779081558
+    rotation:
+      x: 0.01435332365363968
+      y: 0.019965734292581815
+      z: -0.03285674862533806
+      w: 0.999157537940851
+- header:
+    stamp:
+      sec: 1797318938
+      nanosec: 638459697
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.09539674846449975
+      y: 0.14815708729922217
+      z: 0.5288445639441903
+    rotation:
+      x: 0.8911378881134521
+      y: -0.03084648978759611
+      z: -0.08440278346134626
+      w: 0.4447447903915877
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318939
+      nanosec: 229794694
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.031619288950679066
+      y: 0.14819984452463372
+      z: 0.726719632514368
+    rotation:
+      x: 0.9892656333367258
+      y: -0.046294510736966256
+      z: 0.011034732212341861
+      w: 0.13816135371193225
+- header:
+    stamp:
+      sec: 1797318939
+      nanosec: 229794694
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.05764688382380474
+      y: -0.014243471293487473
+      z: 0.7360273368755833
+    rotation:
+      x: 0.9922181390373207
+      y: -0.020684142740723933
+      z: 0.013051538830899559
+      w: 0.1220859866591706
+- header:
+    stamp:
+      sec: 1797318939
+      nanosec: 229794694
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.1638787380807171
+      y: 0.10264839888662326
+      z: 0.7919571392188511
+    rotation:
+      x: -0.008076024967965063
+      y: 0.06570155824810375
+      z: -0.046692731200453086
+      w: 0.9967135355344233
+- header:
+    stamp:
+      sec: 1797318939
+      nanosec: 229794694
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.0930825887519364
+      y: 0.13894208535651742
+      z: 0.5221202365865987
+    rotation:
+      x: 0.8824900312107932
+      y: -0.029042188320055107
+      z: -0.09209432148188441
+      w: 0.4603113425301914
+- header:
+    stamp:
+      sec: 1797318939
+      nanosec: 229794694
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.1508622734994274
+      y: -0.023030350376798563
+      z: 0.7474024288614003
+    rotation:
+      x: -0.15009763269672693
+      y: -0.026742857240281113
+      z: -0.07332410250684447
+      w: 0.9855856615419231
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318939
+      nanosec: 786698576
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.05729612159551702
+      y: -0.01754617461508281
+      z: 0.7337977856257513
+    rotation:
+      x: 0.9914699711345469
+      y: -0.019181657781016565
+      z: 0.013036005886068942
+      w: 0.12825530356975928
+- header:
+    stamp:
+      sec: 1797318939
+      nanosec: 786698576
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.03162145856338076
+      y: 0.14501877990160836
+      z: 0.7293522349236286
+    rotation:
+      x: 0.9920640861764681
+      y: -0.053954755256558726
+      z: -0.054304258406335015
+      w: 0.09974357534694668
+- header:
+    stamp:
+      sec: 1797318939
+      nanosec: 786698576
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.1622702530657491
+      y: 0.09786385141380483
+      z: 0.7832920769584847
+    rotation:
+      x: -0.014428743677664451
+      y: 0.08467600832455
+      z: -0.052087517220845765
+      w: 0.9949415437702224
+- header:
+    stamp:
+      sec: 1797318939
+      nanosec: 786698576
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.1503474799279073
+      y: -0.026205510031950423
+      z: 0.7452442128690397
+    rotation:
+      x: -0.14938546894883048
+      y: -0.025644848733520704
+      z: -0.07305662244292345
+      w: 0.9857428941248346
+- header:
+    stamp:
+      sec: 1797318939
+      nanosec: 786698576
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.0913837045329087
+      y: 0.13519796315828803
+      z: 0.5126536464456679
+    rotation:
+      x: 0.8817124205937188
+      y: -0.03182189157681483
+      z: -0.09591466951174175
+      w: 0.46083722805312927
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318940
+      nanosec: 328371185
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.031915467331140104
+      y: 0.14621796415063842
+      z: 0.7312705643332997
+    rotation:
+      x: 0.9962806558511911
+      y: -0.05044445621503809
+      z: -0.009177408999265496
+      w: 0.06925306331094644
+- header:
+    stamp:
+      sec: 1797318940
+      nanosec: 328371185
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.05690858394766621
+      y: -0.016707284167801262
+      z: 0.7316451717001569
+    rotation:
+      x: 0.987642731830574
+      y: -0.017454659884063174
+      z: -0.005363827146504311
+      w: 0.15565474123493606
+- header:
+    stamp:
+      sec: 1797318940
+      nanosec: 328371185
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.1635795299416864
+      y: 0.09955039789009487
+      z: 0.7906252869544361
+    rotation:
+      x: -0.018577192239682745
+      y: 0.08259544271454462
+      z: -0.05423912192282638
+      w: 0.9949326602460686
+- header:
+    stamp:
+      sec: 1797318940
+      nanosec: 328371185
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.09536167803621753
+      y: 0.14034167632777958
+      z: 0.5274492625332514
+    rotation:
+      x: 0.893296468097593
+      y: -0.04004255012838019
+      z: -0.11103192969324402
+      w: 0.43369335347936394
+- header:
+    stamp:
+      sec: 1797318940
+      nanosec: 328371185
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.14914338616986195
+      y: -0.022929962046010305
+      z: 0.7339171337004132
+    rotation:
+      x: -0.18517945526888965
+      y: -0.024546362667903634
+      z: -0.08477900922883169
+      w: 0.9787331429047811
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318940
+      nanosec: 771129085
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.03324444028002343
+      y: 0.14563530763192672
+      z: 0.724840707819373
+    rotation:
+      x: 0.9913504238431217
+      y: -0.04378314523726495
+      z: 0.03052001976768728
+      w: 0.11989954850863885
+- header:
+    stamp:
+      sec: 1797318940
+      nanosec: 771129085
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.05878179016565219
+      y: -0.015882134783196646
+      z: 0.7324101243416776
+    rotation:
+      x: 0.9980273616467038
+      y: -0.025150720917902103
+      z: -0.05361664026221337
+      w: -0.02083464731695015
+- header:
+    stamp:
+      sec: 1797318940
+      nanosec: 771129085
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.16239679797708464
+      y: 0.10094108448040565
+      z: 0.7942119585501817
+    rotation:
+      x: -0.02767652321296641
+      y: 0.08006110313293462
+      z: -0.05482142201715955
+      w: 0.9948963973781372
+- header:
+    stamp:
+      sec: 1797318940
+      nanosec: 771129085
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.09696116069878816
+      y: 0.140797343719968
+      z: 0.5263907460349785
+    rotation:
+      x: 0.8947644427505491
+      y: -0.0386591398004019
+      z: -0.10208015274142059
+      w: 0.4329915764948325
+- header:
+    stamp:
+      sec: 1797318940
+      nanosec: 771129085
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.14714323177189362
+      y: -0.02100139948321833
+      z: 0.7277549898953686
+    rotation:
+      x: -0.1954365464614138
+      y: -0.022884141608541696
+      z: -0.09400019429664819
+      w: 0.975932802933823
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318941
+      nanosec: 742289774
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.03467665788093635
+      y: 0.14523663127525488
+      z: 0.7246085090161007
+    rotation:
+      x: 0.9926994784417555
+      y: -0.05192360979546164
+      z: -0.03035873319678125
+      w: 0.10454679127530338
+- header:
+    stamp:
+      sec: 1797318941
+      nanosec: 742289774
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.06030568037980048
+      y: -0.016639988662075583
+      z: 0.727691191567875
+    rotation:
+      x: 0.9950585718995318
+      y: -0.01848151051469916
+      z: -0.0400693747767721
+      w: 0.08894558709322108
+- header:
+    stamp:
+      sec: 1797318941
+      nanosec: 742289774
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.16036587610904995
+      y: 0.09979769555132151
+      z: 0.7929844447581821
+    rotation:
+      x: -0.03984149036286185
+      y: 0.08818267798176259
+      z: -0.05545333180542607
+      w: 0.9937612383974875
+- header:
+    stamp:
+      sec: 1797318941
+      nanosec: 742289774
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.14509343486392146
+      y: -0.02166189161106194
+      z: 0.7214936922126052
+    rotation:
+      x: -0.19924820133304325
+      y: -0.023316916334482993
+      z: -0.09380662410061102
+      w: 0.9751701353882022
+- header:
+    stamp:
+      sec: 1797318941
+      nanosec: 742289774
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.09816395439186186
+      y: 0.14705938043790412
+      z: 0.5517941526716486
+    rotation:
+      x: 0.907347807571237
+      y: -0.014893365569012443
+      z: -0.11373897863828814
+      w: 0.4044274823698514
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318942
+      nanosec: 465864526
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.03813908750576597
+      y: 0.14571807031679568
+      z: 0.7249386736551673
+    rotation:
+      x: 0.9896152261985811
+      y: -0.047311355853062384
+      z: 0.0012718547248841236
+      w: 0.13572664465326986
+- header:
+    stamp:
+      sec: 1797318942
+      nanosec: 465864526
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.0640467320530924
+      y: -0.016445674420008247
+      z: 0.7297284583456818
+    rotation:
+      x: 0.9928719787585882
+      y: -0.017672851285370807
+      z: -0.011993322213425132
+      w: 0.11725640428452423
+- header:
+    stamp:
+      sec: 1797318942
+      nanosec: 465864526
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.14134720736003603
+      y: -0.02274389303052843
+      z: 0.7232233218103713
+    rotation:
+      x: -0.19748192598118863
+      y: -0.017344967180117132
+      z: -0.08743136637265331
+      w: 0.9762457668018294
+- header:
+    stamp:
+      sec: 1797318942
+      nanosec: 465864526
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.10529636649408919
+      y: 0.14960316869441342
+      z: 0.5679077140588364
+    rotation:
+      x: 0.9144751717148388
+      y: -0.017071961958902763
+      z: -0.10825709280174775
+      w: 0.3895177920071221
+- header:
+    stamp:
+      sec: 1797318942
+      nanosec: 465864526
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.15842278154823103
+      y: 0.10206279865138715
+      z: 0.8029034421599245
+    rotation:
+      x: -0.04127139192958244
+      y: 0.09825431876304348
+      z: -0.05370810208968306
+      w: 0.9928535646421023
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318943
+      nanosec: 6422543
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.040240427304053854
+      y: 0.14723341030728132
+      z: 0.716726521745384
+    rotation:
+      x: 0.9823938561281713
+      y: -0.040792001965834525
+      z: 0.02224931703881824
+      w: 0.18095107600826116
+- header:
+    stamp:
+      sec: 1797318943
+      nanosec: 6422543
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.06630987946890746
+      y: -0.013499094086234315
+      z: 0.7277559120868407
+    rotation:
+      x: 0.9895133718938824
+      y: -0.014127020150504571
+      z: -0.0050369057088979164
+      w: 0.1436605155418361
+- header:
+    stamp:
+      sec: 1797318943
+      nanosec: 6422543
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.13851673485813823
+      y: -0.02168126135300125
+      z: 0.7325444049307569
+    rotation:
+      x: -0.16537743798826074
+      y: -0.013724279368069043
+      z: -0.07991840313997692
+      w: 0.9828911414799822
+- header:
+    stamp:
+      sec: 1797318943
+      nanosec: 6422543
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.10415500095960502
+      y: 0.1477824160491642
+      z: 0.5511288403417445
+    rotation:
+      x: 0.9078420371581135
+      y: -0.01696580901847018
+      z: -0.10212101402657052
+      w: 0.40633273974310774
+- header:
+    stamp:
+      sec: 1797318943
+      nanosec: 6422543
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.14963139065198294
+      y: 0.09458046329518804
+      z: 0.7631242413053902
+    rotation:
+      x: -0.063055163330392
+      y: -0.11618855182685292
+      z: -0.03750909195079208
+      w: 0.9905136722038638
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318943
+      nanosec: 613129537
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.046884864712313075
+      y: 0.14921740748212203
+      z: 0.7155213085492373
+    rotation:
+      x: 0.9834448613027454
+      y: -0.03988344466372095
+      z: 0.0029681140673794328
+      w: 0.17673908995426774
+- header:
+    stamp:
+      sec: 1797318943
+      nanosec: 613129537
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.0736423858058229
+      y: -0.011515097084519223
+      z: 0.7288323787794069
+    rotation:
+      x: 0.9918868305654068
+      y: -0.012550784529206476
+      z: 0.01424595505414778
+      w: 0.12569823357234744
+- header:
+    stamp:
+      sec: 1797318943
+      nanosec: 613129537
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.14685408296637698
+      y: 0.10312577324226767
+      z: 0.7921803698424899
+    rotation:
+      x: -0.019843845373709864
+      y: -0.012018550613499119
+      z: -0.041557999019192514
+      w: 0.998866712309233
+- header:
+    stamp:
+      sec: 1797318943
+      nanosec: 613129537
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.13228103109436876
+      y: -0.02123868410313677
+      z: 0.7365775698191953
+    rotation:
+      x: -0.15325117654355172
+      y: -0.002790301741307566
+      z: -0.07427245621042593
+      w: 0.9853881942425939
+- header:
+    stamp:
+      sec: 1797318943
+      nanosec: 613129537
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.10841043859580696
+      y: 0.14102756006974956
+      z: 0.5366217009913747
+    rotation:
+      x: 0.8833575973897978
+      y: -0.00832669710795963
+      z: -0.07180482440390686
+      w: 0.4630918790492015
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318944
+      nanosec: 253951580
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.06696961347915739
+      y: 0.14723249848885317
+      z: 0.7132774603129735
+    rotation:
+      x: 0.9804516134412422
+      y: -0.034706493867351355
+      z: -0.021684732713939805
+      w: 0.19245743776488725
+- header:
+    stamp:
+      sec: 1797318944
+      nanosec: 253951580
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.11073332540048855
+      y: -0.022705779533688762
+      z: 0.7273591215333639
+    rotation:
+      x: -0.1869548223900647
+      y: 0.015306250542872995
+      z: -0.07498332461576117
+      w: 0.9793830272722647
+- header:
+    stamp:
+      sec: 1797318944
+      nanosec: 253951580
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.12100604947147944
+      y: 0.0884814283662454
+      z: 0.7462881279200653
+    rotation:
+      x: -0.0804033608294533
+      y: -0.1669648382321424
+      z: -0.026975934086943036
+      w: 0.9823086792559558
+- header:
+    stamp:
+      sec: 1797318944
+      nanosec: 253951580
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.11793993980359073
+      y: 0.13860655445180042
+      z: 0.5204687185217244
+    rotation:
+      x: 0.8796243975399555
+      y: 0.001487120711719723
+      z: -0.09159778605769862
+      w: 0.4667639160365624
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318944
+      nanosec: 894476960
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.07802743254316835
+      y: 0.14596417554451135
+      z: 0.7154714913861142
+    rotation:
+      x: 0.977729697791463
+      y: -0.028730710409692148
+      z: -0.08304189705042418
+      w: 0.19058653591016186
+- header:
+    stamp:
+      sec: 1797318944
+      nanosec: 894476960
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.1016256606142602
+      y: -0.014772111762692988
+      z: 0.7288631764501814
+    rotation:
+      x: 0.9905168163506495
+      y: 0.002224662959246165
+      z: -0.027951889308400237
+      w: 0.1344997371201242
+- header:
+    stamp:
+      sec: 1797318944
+      nanosec: 894476960
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.09677098183583813
+      y: -0.029632345362424276
+      z: 0.7318609170636263
+    rotation:
+      x: -0.16821772963759146
+      y: 0.012391107362052229
+      z: -0.05951836037542092
+      w: 0.9838733763407453
+- header:
+    stamp:
+      sec: 1797318944
+      nanosec: 894476960
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.10858397970299934
+      y: 0.07425241997371695
+      z: 0.7233650980468573
+    rotation:
+      x: -0.07438708371827339
+      y: -0.12210503852964454
+      z: -0.016903892238057324
+      w: 0.9895813153898818
+- header:
+    stamp:
+      sec: 1797318944
+      nanosec: 894476960
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.1308502641678741
+      y: 0.14584098954809713
+      z: 0.5350378584331337
+    rotation:
+      x: 0.8962790346377381
+      y: 0.001979537699218907
+      z: -0.12223305034507989
+      w: 0.42630863808123687
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318945
+      nanosec: 486930169
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.06708776484441764
+      y: 0.14727146392806192
+      z: 0.7258660802595254
+    rotation:
+      x: 0.9730562252684261
+      y: -0.03149675136617956
+      z: -0.09524255672018425
+      w: 0.20760152337866347
+- header:
+    stamp:
+      sec: 1797318945
+      nanosec: 486930169
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.12552193178891832
+      y: 0.08603515996668391
+      z: 0.7719244410880663
+    rotation:
+      x: -0.07561137761268456
+      y: 0.011301990224985119
+      z: -0.040628055041675055
+      w: 0.9962452236954499
+- header:
+    stamp:
+      sec: 1797318945
+      nanosec: 486930169
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.10671192463076794
+      y: -0.03303156975154177
+      z: 0.739302650480322
+    rotation:
+      x: -0.15861170399858468
+      y: -0.005091847392476322
+      z: -0.049544022360520794
+      w: 0.9860840685728257
+- header:
+    stamp:
+      sec: 1797318945
+      nanosec: 486930169
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.12636659093951053
+      y: 0.15003239165021776
+      z: 0.5659360542971174
+    rotation:
+      x: 0.9037970152913587
+      y: 0.034590962538605496
+      z: -0.0817055885514781
+      w: 0.4186628921465825
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318946
+      nanosec: 70484326
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.03505026950094434
+      y: 0.1511287606629652
+      z: 0.729897957274442
+    rotation:
+      x: 0.9921580407543428
+      y: -0.028473601379762837
+      z: 0.0390538476371237
+      w: 0.11526696480651631
+- header:
+    stamp:
+      sec: 1797318946
+      nanosec: 70484326
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.1645706342464404
+      y: 0.09870434777492185
+      z: 0.7925933968117298
+    rotation:
+      x: -0.02303246107858328
+      y: 0.009996381613244117
+      z: -0.04541288014180646
+      w: 0.9986527166180102
+- header:
+    stamp:
+      sec: 1797318946
+      nanosec: 70484326
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.14158489011204936
+      y: -0.026606698015878477
+      z: 0.7369099934950258
+    rotation:
+      x: -0.17303107997379347
+      y: -0.004388231710687794
+      z: -0.06096638940328604
+      w: 0.9830178473195097
+- header:
+    stamp:
+      sec: 1797318946
+      nanosec: 70484326
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.0994373370856025
+      y: 0.1540510463258596
+      z: 0.5840966374663498
+    rotation:
+      x: 0.9062004528580834
+      y: 0.03706208860043774
+      z: -0.08738749933801009
+      w: 0.41205650800324367
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318946
+      nanosec: 681495963
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.056204864462785276
+      y: -0.013324502573971084
+      z: 0.7252561457275924
+    rotation:
+      x: 0.9906017711201269
+      y: -0.007835676003517497
+      z: -0.01380205483652926
+      w: 0.13585373207065396
+- header:
+    stamp:
+      sec: 1797318946
+      nanosec: 681495963
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.014510446297057047
+      y: 0.15013524959475033
+      z: 0.7215998331782307
+    rotation:
+      x: 0.9967397279180363
+      y: -0.04652658897148343
+      z: 0.00038333357833630774
+      w: 0.06591695050535437
+- header:
+    stamp:
+      sec: 1797318946
+      nanosec: 681495963
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.08518198468686755
+      y: 0.15348595191372227
+      z: 0.5751022034532934
+    rotation:
+      x: 0.9119309092153454
+      y: 0.0031005793637760453
+      z: -0.08500931963890491
+      w: 0.4014297183814533
+- header:
+    stamp:
+      sec: 1797318946
+      nanosec: 681495963
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.16346916649788884
+      y: -0.02294159636492777
+      z: 0.7286798281099589
+    rotation:
+      x: -0.1713675986474985
+      y: -0.025213587660177356
+      z: -0.07518003851478389
+      w: 0.982010887383642
+- header:
+    stamp:
+      sec: 1797318946
+      nanosec: 681495963
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.17722979786052376
+      y: 0.09269210842974243
+      z: 0.7501487431593559
+    rotation:
+      x: -0.07910081246524926
+      y: 0.011760054936153772
+      z: -0.05474659432562124
+      w: 0.9952927071896901
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318947
+      nanosec: 407258058
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.001754240877196017
+      y: 0.14501585777653633
+      z: 0.7205012659644054
+    rotation:
+      x: 0.9933093122426734
+      y: -0.04871429990608641
+      z: 0.0031763461520406726
+      w: 0.10465867389647887
+- header:
+    stamp:
+      sec: 1797318947
+      nanosec: 407258058
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.03396124958553517
+      y: -0.017977235618643034
+      z: 0.7267489587128103
+    rotation:
+      x: 0.9919540975555237
+      y: -0.013763351981455023
+      z: 0.003115413185366113
+      w: 0.12580911209338305
+- header:
+    stamp:
+      sec: 1797318947
+      nanosec: 407258058
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.19398715692770524
+      y: 0.09402637094432936
+      z: 0.7659774651361533
+    rotation:
+      x: -0.049360831777872094
+      y: 0.028182677913575753
+      z: -0.04833634053250113
+      w: 0.997212536591745
+- header:
+    stamp:
+      sec: 1797318947
+      nanosec: 407258058
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.07326179537751089
+      y: 0.1401098857049743
+      z: 0.5293491454671775
+    rotation:
+      x: 0.8892716543584508
+      y: -0.03823887211371986
+      z: -0.09858032489045156
+      w: 0.44498947510985887
+- header:
+    stamp:
+      sec: 1797318947
+      nanosec: 407258058
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.17870654040560607
+      y: -0.027052581693836175
+      z: 0.7318869999455753
+    rotation:
+      x: -0.159077092609086
+      y: -0.04099171778536295
+      z: -0.07752879992367032
+      w: 0.9833633320713361
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318947
+      nanosec: 989517587
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: -0.006890151332070796
+      y: 0.14231737028760996
+      z: 0.7141019494045677
+    rotation:
+      x: 0.9928328381834663
+      y: -0.04173861158351803
+      z: 0.07125575553719445
+      w: 0.08639132497228397
+- header:
+    stamp:
+      sec: 1797318947
+      nanosec: 989517587
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.07040444602130327
+      y: 0.14114082966455754
+      z: 0.5461634760295121
+    rotation:
+      x: 0.89948256936126
+      y: -0.033866012083806595
+      z: -0.06962304293413116
+      w: 0.4300428263945322
+- header:
+    stamp:
+      sec: 1797318947
+      nanosec: 989517587
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.18653031326539588
+      y: -0.029445150232281378
+      z: 0.7220029757379278
+    rotation:
+      x: -0.17552905145137282
+      y: -0.05159987832515872
+      z: -0.07999074950412594
+      w: 0.9798614619665263
+- header:
+    stamp:
+      sec: 1797318947
+      nanosec: 989517587
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.19728868512712588
+      y: 0.08663900712014036
+      z: 0.7515512147405411
+    rotation:
+      x: -0.12336456937731603
+      y: -0.16908688267209895
+      z: -0.021862274849344835
+      w: 0.9776056720728419
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318948
+      nanosec: 569955978
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.2102335020238025
+      y: 0.10741545033237555
+      z: 0.7959562364926166
+    rotation:
+      x: -0.0198706019083646
+      y: -0.09261477811670886
+      z: -0.019729382574274215
+      w: 0.9953082002663446
+- header:
+    stamp:
+      sec: 1797318948
+      nanosec: 569955978
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.18886881913986514
+      y: -0.020637774071080615
+      z: 0.7150310882467592
+    rotation:
+      x: -0.17143171614762553
+      y: -0.06272003118145121
+      z: -0.0914269909592401
+      w: 0.978937418689988
+- header:
+    stamp:
+      sec: 1797318948
+      nanosec: 569955978
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.06040151050057886
+      y: 0.14517705536199998
+      z: 0.5373563174088121
+    rotation:
+      x: 0.9040683345331172
+      y: 0.0022102787695338776
+      z: -0.06747199754568436
+      w: 0.4220226187178499
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318949
+      nanosec: 56392435
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.060251020300661345
+      y: 0.15992527895129305
+      z: 0.5351967343028492
+    rotation:
+      x: 0.8970942061337885
+      y: 0.007719366740106506
+      z: -0.1035748523485715
+      w: 0.42945855057186955
+- header:
+    stamp:
+      sec: 1797318949
+      nanosec: 56392435
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.18740734381100843
+      y: -0.0015511606939929536
+      z: 0.709123844960378
+    rotation:
+      x: -0.18733293446659238
+      y: -0.051232021936038756
+      z: -0.09570001360143122
+      w: 0.9762802666187443
+- header:
+    stamp:
+      sec: 1797318949
+      nanosec: 56392435
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.20803681874308244
+      y: 0.13016192777642333
+      z: 0.7948789085903805
+    rotation:
+      x: 0.08850378743181751
+      y: -0.07926921847922203
+      z: -0.0010071302180587785
+      w: 0.9929161375970484
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318949
+      nanosec: 709174786
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.060133890229037736
+      y: 0.1702595804892858
+      z: 0.5232462533225215
+    rotation:
+      x: 0.8772450383568353
+      y: 0.01147476332388691
+      z: -0.08337736117631864
+      w: 0.472607329744524
+- header:
+    stamp:
+      sec: 1797318949
+      nanosec: 709174786
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.1845412877882241
+      y: 0.02085242629698605
+      z: 0.7110353655224779
+    rotation:
+      x: -0.2092403595966368
+      y: -0.0333746646827385
+      z: -0.08963769744841056
+      w: 0.9731750545864459
+- header:
+    stamp:
+      sec: 1797318949
+      nanosec: 709174786
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.20565459394439595
+      y: 0.15637842564020166
+      z: 0.77911818622791
+    rotation:
+      x: 0.2210435953557814
+      y: -0.0849373219927079
+      z: 0.0023696612389382996
+      w: 0.9715553329535633
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318950
+      nanosec: 233185741
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.1449963691555083
+      y: 0.04214538599376222
+      z: 0.7346477895230433
+    rotation:
+      x: -0.20855114789228424
+      y: -0.011223724176857935
+      z: -0.08170434390004908
+      w: 0.9745280123815194
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318950
+      nanosec: 924974271
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.1665485249426345
+      y: 0.1353429714088782
+      z: 0.7659956863646806
+    rotation:
+      x: 0.14279894098005727
+      y: -0.04658840462610999
+      z: -0.02347947993559065
+      w: 0.988375787355863
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318951
+      nanosec: 515203593
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.1474966264054694
+      y: 0.0742442710213243
+      z: 0.657268391159186
+    rotation:
+      x: -0.02828245493715447
+      y: -0.18594470468693827
+      z: -0.04543100332905593
+      w: 0.9811017752904794
+- header:
+    stamp:
+      sec: 1797318951
+      nanosec: 515203593
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.142918763959193
+      y: -0.020774895579198104
+      z: 0.6508745460542471
+    rotation:
+      x: -0.16591556359418888
+      y: 0.00955765280528187
+      z: -0.1186839971777163
+      w: 0.9789253218933486
+- header:
+    stamp:
+      sec: 1797318951
+      nanosec: 515203593
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.09065745558068586
+      y: 0.12711811727886355
+      z: 0.49449337269836247
+    rotation:
+      x: 0.9058321438345786
+      y: -0.009073964808805346
+      z: -0.11740141771470958
+      w: 0.4069431133184051
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318952
+      nanosec: 37395779
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.01466146732043023
+      y: 0.12282013750527887
+      z: 0.6396326554635763
+    rotation:
+      x: 0.9939746398706248
+      y: -0.07444116752654859
+      z: -0.02799659813804561
+      w: 0.0754262445309508
+- header:
+    stamp:
+      sec: 1797318952
+      nanosec: 37395779
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.15565182026887367
+      y: -0.03979709114294844
+      z: 0.6190821752380964
+    rotation:
+      x: -0.1358903665004202
+      y: 0.005839744806654846
+      z: -0.11546044078101222
+      w: 0.9839555845096002
+- header:
+    stamp:
+      sec: 1797318952
+      nanosec: 37395779
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.10791159338930773
+      y: 0.12801287352001767
+      z: 0.5169839113220313
+    rotation:
+      x: 0.9311196880502196
+      y: -0.027503118187527233
+      z: -0.13083228698911792
+      w: 0.3393267123237157
+- header:
+    stamp:
+      sec: 1797318952
+      nanosec: 37395779
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.14932301544963408
+      y: 0.06006249602731757
+      z: 0.6021556335702396
+    rotation:
+      x: 0.023470433807532522
+      y: -0.15905508224522188
+      z: -0.04021865304917764
+      w: 0.9861709179933069
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318952
+      nanosec: 654667070
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.04254337057092565
+      y: -0.042576391290329654
+      z: 0.6289477560033816
+    rotation:
+      x: 0.9943764787919583
+      y: -0.03233004966110063
+      z: -0.012737195248263887
+      w: 0.10003974295960663
+- header:
+    stamp:
+      sec: 1797318952
+      nanosec: 654667070
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.025473317628379982
+      y: 0.11207712522313146
+      z: 0.5968497436987238
+    rotation:
+      x: 0.996384255498439
+      y: -0.08043141338242599
+      z: -0.011028824290967656
+      w: 0.025051310761824937
+- header:
+    stamp:
+      sec: 1797318952
+      nanosec: 654667070
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.15744814354534897
+      y: -0.04925942284142697
+      z: 0.5908748857727198
+    rotation:
+      x: -0.1274595421929995
+      y: 0.006840534716631371
+      z: -0.112746056107737
+      w: 0.9853910893756309
+- header:
+    stamp:
+      sec: 1797318952
+      nanosec: 654667070
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.11100264556235438
+      y: 0.12142833026455213
+      z: 0.49750906342649925
+    rotation:
+      x: 0.9314192780109066
+      y: -0.03140308310051154
+      z: -0.13477173862562997
+      w: 0.3366133588989728
+- header:
+    stamp:
+      sec: 1797318952
+      nanosec: 654667070
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.1493721090566416
+      y: 0.05441854228395063
+      z: 0.579417889915105
+    rotation:
+      x: 0.04521430389150089
+      y: -0.1341336597480141
+      z: -0.0429922322876579
+      w: 0.9889972173920082
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318953
+      nanosec: 526766159
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.02835984544253095
+      y: 0.10545898372784755
+      z: 0.5873257585909568
+    rotation:
+      x: 0.9851351781791418
+      y: -0.07846108852305883
+      z: -0.03315103669392576
+      w: 0.14917622822636734
+- header:
+    stamp:
+      sec: 1797318953
+      nanosec: 526766159
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.15928452955528266
+      y: -0.05463363778304277
+      z: 0.575533344734832
+    rotation:
+      x: -0.1440371416351849
+      y: 0.018788794391375905
+      z: -0.1077965137896182
+      w: 0.9835040389595199
+- header:
+    stamp:
+      sec: 1797318953
+      nanosec: 526766159
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.11335480793434863
+      y: 0.11261680961239265
+      z: 0.4688674885800993
+    rotation:
+      x: 0.9232662337447995
+      y: -0.060966019311790146
+      z: -0.10200596732043206
+      w: 0.365318202047189
+- header:
+    stamp:
+      sec: 1797318953
+      nanosec: 526766159
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.15288666709517892
+      y: 0.05237816225928893
+      z: 0.579722861435759
+    rotation:
+      x: 0.03321699880639104
+      y: -0.12112406007445174
+      z: -0.048505177330594756
+      w: 0.9908949696277121
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318954
+      nanosec: 107942154
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_box
+  transform:
+    translation:
+      x: 0.0513303184547122
+      y: -0.05485337126893895
+      z: 0.5906531645281043
+    rotation:
+      x: 0.995292220425295
+      y: -0.04187042557871282
+      z: -0.031233110763189423
+      w: 0.08163795817386522
+- header:
+    stamp:
+      sec: 1797318954
+      nanosec: 107942154
+    frame_id: camera_optical_frame
+  child_frame_id: tagged_book
+  transform:
+    translation:
+      x: 0.03769274670503106
+      y: 0.10199711365636607
+      z: 0.5857070524890108
+    rotation:
+      x: 0.9885272466182066
+      y: -0.0799813977201391
+      z: -0.006932293144647022
+      w: 0.12794061913214744
+- header:
+    stamp:
+      sec: 1797318954
+      nanosec: 107942154
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.15375654775018424
+      y: -0.058699217475134166
+      z: 0.5878239002803507
+    rotation:
+      x: -0.13142391218724037
+      y: 0.02535940251851115
+      z: -0.10377851363371517
+      w: 0.9855529798632245
+- header:
+    stamp:
+      sec: 1797318954
+      nanosec: 107942154
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.15165803567418779
+      y: 0.05416632020044913
+      z: 0.6055628989504706
+    rotation:
+      x: -0.07848163396062453
+      y: -0.1994956736344342
+      z: -0.061497960411077864
+      w: 0.9748128590643905
+- header:
+    stamp:
+      sec: 1797318954
+      nanosec: 107942154
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.11930076557245489
+      y: 0.1125718433938177
+      z: 0.4756259042596972
+    rotation:
+      x: 0.9326305126995859
+      y: -0.05346885635123712
+      z: -0.11050656806996993
+      w: 0.3393076872038055
+---
+transforms:
+- header:
+    stamp:
+      sec: 1797318954
+      nanosec: 737437282
+    frame_id: camera_optical_frame
+  child_frame_id: calculator
+  transform:
+    translation:
+      x: -0.1468114197541535
+      y: 0.04887809421621332
+      z: 0.6152450657966422
+    rotation:
+      x: -0.11099277912103742
+      y: -0.24553497367912386
+      z: -0.0623240584794142
+      w: 0.9609936999887331
+- header:
+    stamp:
+      sec: 1797318954
+      nanosec: 737437282
+    frame_id: camera_optical_frame
+  child_frame_id: remote
+  transform:
+    translation:
+      x: 0.11599165089433393
+      y: 0.11402373541288008
+      z: 0.5220878111103069
+    rotation:
+      x: 0.9385422175293852
+      y: -0.018126332631225376
+      z: -0.13893967944503108
+      w: 0.3154452527081021
+- header:
+    stamp:
+      sec: 1797318954
+      nanosec: 737437282
+    frame_id: camera_optical_frame
+  child_frame_id: hugo_box
+  transform:
+    translation:
+      x: -0.14932274905827014
+      y: -0.05529573458066865
+      z: 0.6059413000462593
+    rotation:
+      x: 0.08342398539842469
+      y: -0.09692032890122111
+      z: -0.1216003915186871
+      w: 0.9843069812250772
+---

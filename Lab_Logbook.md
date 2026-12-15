@@ -362,3 +362,226 @@ Questions 1-4: Documented.
 Automatic pose reliability: Requires improvement.
 Group repository synchronisation: To be verified.
 Final lecturer sign-off: Pending.
+
+## Final Model Improvement - Version 3
+### 14-15 December 2026
+
+### Object Selection and Justification
+
+Earlier experiments with the mug and stapler revealed
+inconsistent keypoint predictions and high reprojection
+errors during automatic 3D pose estimation.
+
+The final three untagged objects were therefore selected
+as follows:
+
+- Casio Graph 35+E calculator
+- HUGO box
+- LG remote control
+
+The calculator and HUGO box provide more clearly
+identifiable geometric landmarks.
+
+The previous experiments were retained as evidence of
+iterative development.
+
+### Dataset Collection
+
+| Image Category | Original Images |
+|---|---:|
+| Calculator | 120 |
+| HUGO box | 120 |
+| Remote | 120 |
+| Mixed objects | 60 |
+| Background images | 20 |
+| Total | 440 |
+
+Images were collected using different backgrounds,
+object positions, distances and viewing angles.
+
+Roboflow was used for AI-assisted keypoint annotation
+and annotation review.
+
+The final dataset contains three classes with six
+keypoints per object.
+
+### Roboflow Dataset Version 3
+
+Training augmentations:
+
+- Brightness adjustment: +/-15%
+- Exposure adjustment: +/-10%
+- Blur: up to 1 pixel
+- No horizontal or vertical flipping
+
+| Split | Images |
+|---|---:|
+| Training | 927 |
+| Validation | 86 |
+| Testing | 45 |
+| Total | 1058 |
+
+### Physical Object Measurements
+
+Calculator dimensions:
+
+- Length: 180 mm
+- Width: 83 mm
+- Maximum thickness: approximately 24 mm
+
+Calculator keypoints:
+
+1. LCD top-left corner
+2. LCD top-right corner
+3. LCD bottom-right corner
+4. LCD bottom-left corner
+5. Centre of the zero button
+6. Centre of the blue EXE button
+
+The button height relative to the LCD plane was
+approximated in the 3D model.
+
+HUGO box dimensions:
+
+- Length: 117 mm
+- Width: 90 mm
+- Height: 22 mm
+
+HUGO box keypoints:
+
+1. Lid top-left corner
+2. Lid top-right corner
+3. Lid bottom-right corner
+4. Lid bottom-left corner
+5. Top-left landmark of the H
+6. Centre of the O
+
+The existing six remote-control keypoints were retained.
+
+All 3D coordinates are stored in metres in objects.yaml.
+
+### Annotation Geometry Validation
+
+Annotated validation keypoints were evaluated using
+SolvePnP and camera calibration parameters.
+
+| Object | Successful Solutions | Mean Error |
+|---|---:|---:|
+| Calculator | 35 | 1.78 px |
+| HUGO box | 33 | 2.62 px |
+| Remote | 30 | 1.65 px |
+
+Overall, 98 out of 100 annotated instances produced
+successful pose solutions.
+
+All 98 successful solutions had mean reprojection
+errors below the 8-pixel threshold.
+
+This experiment evaluates geometric consistency,
+not independently measured physical pose accuracy.
+
+### Final Model Training
+
+- Architecture: YOLO11n-pose
+- Environment: Google Colab
+- GPU: NVIDIA Tesla T4
+- Epochs completed: 150
+- Image size: 416 x 416
+- Batch size: 16
+- Random seed: 42
+- Patience: 30
+- Number of classes: 3
+- Keypoint shape: [6, 3]
+
+### Independent Test Split Results
+
+The test split contained 45 images and 49 annotated
+object instances.
+
+| Metric | Bounding Boxes | Keypoints |
+|---|---:|---:|
+| Precision | 99.86% | 99.86% |
+| Recall | 100% | 100% |
+| mAP50 | 100% | 100% |
+| mAP50-95 | 98.89% | 99.20% |
+
+These metrics represent performance on the collected
+test split. Similar sequential images across splits
+may inflate measured performance.
+
+### Automatic PnP Evaluation
+
+Confidence threshold: 0.5.
+Keypoint confidence threshold: 0.5.
+Minimum valid keypoints: 4.
+Maximum mean reprojection error: 8 pixels.
+
+| Object | Accepted | Rejected | Mean Error |
+|---|---:|---:|---:|
+| Calculator | 13/13 | 0 | 2.46 px |
+| HUGO box | 19/19 | 0 | 2.82 px |
+| Remote | 16/17 | 1 | 1.94 px |
+
+Overall pose acceptance: 48/49 (97.96%).
+
+No expected object instances were missing from
+the recorded test evaluation.
+
+### Final NCNN Export
+
+The trained model was successfully exported to NCNN
+for Raspberry Pi deployment.
+
+- Approximately 2.67 million model parameters
+- Approximately 10.3 MB exported model
+- Input resolution: 416 x 416
+- Three object classes
+- Six keypoints per object
+
+The complete model and evaluation archive is named
+Group10_Final_Model_V3.zip.
+
+### Final Evidence
+
+The following files are preserved in evidence/lab1/v3/:
+
+- evaluation_summary.json
+- results.csv
+- results.png
+- args.yaml
+- PosePR_curve.png
+- confusion_matrix.png
+
+### Remaining Limitations
+
+- Keypoint predictions depend on viewing angle.
+- Occlusion may cause pose rejection.
+- Physical measurements contain measurement uncertainty.
+- Low reprojection error does not guarantee correct depth.
+- Additional independent real-world testing is desirable.
+
+## Updated Lab 1 Status - Version 3
+
+Camera calibration: Completed.
+
+Dataset collection and annotation: Completed.
+
+Physical keypoint modelling: Completed.
+
+Model training and evaluation: Completed.
+
+NCNN export: Completed.
+
+Offline automatic pose validation: Completed.
+
+Raspberry Pi deployment: Completed.
+
+Live detection of all three untagged objects: Verified.
+
+Simultaneous five-object tracking: Verified in Lab 2.
+
+Physical pose accuracy: Evaluated with limitations.
+
+Repository synchronisation: Pending final push.
+
+Lecturer sign-off: Pending.
