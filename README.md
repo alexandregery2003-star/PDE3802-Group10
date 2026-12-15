@@ -258,3 +258,27 @@ and confirm that all required model files are present.
 The exported Ultralytics model identifies its licence as
 AGPL-3.0. Original third-party licence notices must be
 retained and applicable distribution requirements respected.
+
+### Individual Group Responsibilities
+
+#### Alexandre Gery
+
+- Camera calibration and hardware configuration.
+- Dataset collection, annotation and preparation.
+- YOLO model training, evaluation and optimisation.
+- Physical 3D keypoint modelling.
+- NCNN model export and deployment.
+- Raspberry Pi and ROS2 integration.
+- TF broadcasting and RViz visualisation.
+- System testing and troubleshooting.
+- GitHub repository management and technical documentation.
+
+#### Aba Nuni SSenyange
+
+Assigned responsibilities for the final assessment:
+
+- Presentation preparation.
+- Review of project documentation.
+- Presentation of project objectives and limitations.
+- Assistance during the live demonstration.
+- Preparation for the assessment Q&A.
