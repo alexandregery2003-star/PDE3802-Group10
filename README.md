@@ -282,3 +282,10 @@ Assigned responsibilities for the final assessment:
 - Presentation of project objectives and limitations.
 - Assistance during the live demonstration.
 - Preparation for the assessment Q&A.
+
+## Video Demonstration
+
+The final video demonstrates all five objects, 3D pose estimation,
+object movement and TF visualisation in RViz.
+
+[Download the video demonstration](https://github.com/alexandregery2003-star/PDE3802-Group10/releases/tag/v1.0)
